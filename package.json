@@ -17,8 +17,7 @@
     "dance",
     "motion-capture",
     "mediapipe",
-    "threejs",
-    "vrm"
+    "threejs"
   ],
   "author": "Dance Echo Team",
   "license": "MIT"

@@ -112,4 +112,5 @@ flowchart TD
 4. **API 契约**：新增后端能力先扩 `services/api/client.ts`，前端不直接拼接 `/api/v1` URL。
 5. **测试**：改播放器/姿态/存储后跑 `npm test`；E2E 依赖 `fixtures/1.mp4` 与 8090/5173 常驻。
 6. **忽略规则**：`node_modules/`、`dist/`、`DanceEcho Server/data/`、`vidio/*.mp4`、
-   `.scratch/`、截图与临时目录见根 `.gitignore`，勿提交。
+   `.scratch/`、调试截图与临时目录见根 `.gitignore`，勿提交；README 介绍截图放
+   `docs/screenshots/`（`.gitignore` 中唯一放行的图片目录）。

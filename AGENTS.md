@@ -46,4 +46,5 @@ single-context：仓库根目录一份 `GLOSSARY.md`，架构决定放 `docs/adr
 2. 保留 `.video-card` 等语义类名 / `data-testid`，不要破坏 `scripts/` 的 Playwright 契约。
 3. 任何 `URL.createObjectURL` 都要在卸载/切换时 `revokeObjectURL`。
 4. 改完播放器 / 姿态 / 存储，跑 `cd "local vidio store" && npm test`。
-5. 不要把 `node_modules/`、`dist/`、运行时数据、截图、临时目录写进版本控制（见 `.gitignore`）。
+5. 不要把 `node_modules/`、`dist/`、运行时数据、调试截图、临时目录写进版本控制（见 `.gitignore`）；
+   README 介绍截图统一放 `docs/screenshots/`。

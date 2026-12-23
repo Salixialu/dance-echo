@@ -4,6 +4,22 @@
 > 通过 MediaPipe 姿态识别、Three.js 3D 骨架与 BVH 动捕导出，把「看视频」变成
 > 「可放慢、可镜像、可对照、可做笔记、可跟节拍」的练习闭环。
 
+![Dance Echo 媒体库](docs/screenshots/home.png)
+
+---
+
+## 界面预览
+
+| 视频 + 2D 骨骼叠加 | 3D 可旋转骨架分屏 |
+| :---: | :---: |
+| ![视频叠加骨骼](docs/screenshots/player-overlay.png) | ![3D 骨架分屏](docs/screenshots/player-3d.png) |
+| 2D 发光骨架实时叠在舞者身上，支持多舞者追踪、镜像/倍速/A-B 循环与节拍器。 | 3D 发光骨骼随播放实时同步，可 360° 旋转观察动作，支持 BVH 动捕导出。 |
+
+| 2D 纯骨架分屏 | AI 对话助手 |
+| :---: | :---: |
+| ![2D 纯骨架分屏](docs/screenshots/player-2d.png) | ![AI 对话助手](docs/screenshots/ai-assistant.png) |
+| 视频与 2D 骨架并排对照，实时显示关节角度，方便抠动作细节。 | 舞伴 AI 结合本地媒体库回答问题，可选接入自己的模型 API。 |
+
 ---
 
 ## 一、架构（唯一可信源）
@@ -76,7 +92,7 @@ node serve.js                          # http://127.0.0.1:8088/
 `serve.js` 只托管 `dist/`（含 SPA fallback），并代理 `/api/music/search` 到网易云搜索；
 上游不可用时会返回结构化空结果，让前端平滑降级到内置曲库。
 
-**端口一览**：`5173` Vite dev ｜ `8088` 静态托管 ｜ `8090` 后端 API ｜ `5180` 已废弃的 mobile-collect。
+**端口一览**：`5173` Vite dev ｜ `8088` 静态托管 ｜ `8090` 后端 API。
 
 ---
 
